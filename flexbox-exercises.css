@@ -1,0 +1,79 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+.box{
+    height: 40px;
+}
+p{
+    padding: 20px 20px 20px 0;
+}
+/* flexbox rules*/
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+/* flexbox basics */
+.example{
+    display: flex;
+}
+.example .box{
+    margin: 20px;;
+}
+/* alignment & distribution */
+#alignment .content{
+    display: flex;
+    justify-content: space-around;
+}
+.sub-section .justify-content{
+    justify-content: space-between;
+}
+.justify-content .box{
+    margin: 20px;
+}
+.sub-section .align-items{
+    align-items: center;
+}
+.sub-section .align-items .box{
+    height: 20px;
+    margin: 20px;
+}
+
+/* grow + shrinking */
+.grow-1{
+    flex-grow: 1;
+    margin: 20px;
+}
+.grow-2{
+    flex-grow: 2;
+    margin: 20px 0;
+}
+
+/* changing order */
+.order-3{
+    order: 3;
+}
+.order-1{
+    order: 2;
+}
+.order-2{
+    order: 1;
+}
+
+
+
+
